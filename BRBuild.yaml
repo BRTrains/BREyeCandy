@@ -1,5 +1,6 @@
 project:
   name: BREyeCandy
+  slug: br-eye-candy
   build: true
   docs: true
   target_folders:
